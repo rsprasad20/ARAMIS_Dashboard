@@ -3,10 +3,10 @@
  "short_name": "ARAMIS",
  "start_url": ".",
  "display": "standalone",
- "background_color": "#FFFFFF",
- "theme_color": "#FFFFFF",
+ "background_color": "#001136",
+ "theme_color": "#001136",
  "icons": [
-  {"src": "icon-180.png", "sizes": "180x180", "type": "image/png"},
-  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  {"src": "icon-180.png?v=2", "sizes": "180x180", "type": "image/png"},
+  {"src": "icon-512.png?v=2", "sizes": "512x512", "type": "image/png"}
  ]
 }
